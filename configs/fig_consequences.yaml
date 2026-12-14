@@ -1,0 +1,5 @@
+# Ground-truth consequences of the 23 faulty years against the fault-free year
+# (paired difference, same weather), annual and weekly.
+kappa: anchor              # reference price [kWh per K h]: the physical anchor kappa_0 computed here
+order: [chiller_bias, dp_bias, ct_bias, ct_fouling, chiller_fouling, ct_pi, valve_leak, valve_stuck]
+no_load_mwh: 1.0           # a week with less fault-free cooling than this has no cooling load
